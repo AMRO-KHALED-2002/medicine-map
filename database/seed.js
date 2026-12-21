@@ -70,8 +70,11 @@ db.transaction(() => {
   insU.run('المشرف', process.env.ADMIN_EMAIL || 'admin@example.com',
     bcrypt.hashSync(process.env.ADMIN_PASSWORD || 'admin123', 10), 'admin', null);
   insU.run('صيدلي تجريبي', 'pharmacist@example.com', bcrypt.hashSync('pharma123', 10), 'pharmacist', pIds[0]);
+  // حساب تجريبي لكل صيدلية: pharmacy1@example.com ... pharmacy12@example.com (كلمة المرور pharma123)
+  const hash = bcrypt.hashSync('pharma123', 10);
+  pIds.forEach((id, i) => insU.run('صيدلي ' + pharmacies[i][0], `pharmacy${i + 1}@example.com`, hash, 'pharmacist', id));
 })();
 
 console.log('✅ Seed done:', catalog.categories.length, 'categories,', catalog.medicines.length, 'medicines,', pharmacies.length, 'sample pharmacies.');
 console.log('   Admin:      ', process.env.ADMIN_EMAIL || 'admin@example.com', '/', process.env.ADMIN_PASSWORD || 'admin123');
-console.log('   Pharmacist: pharmacist@example.com / pharma123');
+console.log('   Pharmacist: pharmacist@example.com / pharma123  (also pharmacy1..%d@example.com)', pharmacies.length);
