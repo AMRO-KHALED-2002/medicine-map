@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميديسن ماب | ابحث عن دوائك في صيدليات غزة</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/" data-i18n="brand"></a>
+  <nav>
+    <a href="pharmacist.html" data-i18n="nav_pharmacist"></a>
+    <a href="admin.html" data-i18n="nav_admin"></a>
+    <button id="langBtn" class="btn small" type="button"></button>
+  </nav>
+</header>
+
+<main class="container wide">
+  <section class="card searchcard">
+    <form id="searchForm" class="search" autocomplete="off">
+      <div class="suggest-wrap">
+        <input id="q" type="search" data-i18n-placeholder="search_placeholder" autocomplete="off"
+               role="combobox" aria-expanded="false" aria-controls="suggestBox" aria-autocomplete="list" required>
+        <ul id="suggestBox" class="suggest" role="listbox" hidden></ul>
+      </div>
+      <select id="area" aria-label="area"></select>
+      <button class="btn primary" data-i18n="search"></button>
+    </form>
+    <div class="locbar">
+      <button type="button" id="gpsBtn" class="btn small" data-i18n="use_location"></button>
+      <button type="button" id="setBtn" class="btn small" data-i18n="set_on_map"></button>
+      <span id="locStatus" class="muted"></span>
+    </div>
+  </section>
+
+  <p id="msg" class="muted" role="status"></p>
+
+  <div class="layout">
+    <section id="left">
+      <!-- الأقسام (الصفحة الرئيسية) -->
+      <div id="catsBox" class="card">
+        <h2 data-i18n="categories_title"></h2>
+        <p class="muted" data-i18n="categories_sub"></p>
+        <div id="cats" class="cats"></div>
+      </div>
+      <!-- أدوية القسم المختار -->
+      <div id="catPanel" class="card" hidden></div>
+      <!-- نتائج البحث -->
+      <div id="results"></div>
+    </section>
+
+    <aside class="mapcol">
+      <div id="map" class="map"></div>
+      <div id="mapMsg" class="map-msg" hidden></div>
+      <div id="routeInfo" class="card routeinfo" hidden></div>
+      <div class="legend" id="legend"></div>
+    </aside>
+  </div>
+</main>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/search.js"></script>
+</body>
+</html>

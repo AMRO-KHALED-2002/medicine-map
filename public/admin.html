@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميديسن ماب | لوحة المشرف</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/" data-i18n="brand"></a>
+  <nav>
+    <a href="/" data-i18n="home"></a>
+    <button id="logoutBtn" class="btn small" type="button" hidden data-i18n="logout"></button>
+    <button id="langBtn" class="btn small" type="button"></button>
+  </nav>
+</header>
+<main class="container">
+  <p id="msg" class="muted"></p>
+  <form id="loginForm" class="card grid">
+    <input type="email" name="email" data-i18n-placeholder="email" required>
+    <input type="password" name="password" data-i18n-placeholder="password" required>
+    <button class="btn primary" data-i18n="login"></button>
+  </form>
+
+  <div id="dash" hidden>
+    <div class="tabs">
+      <button class="btn active" id="tabPh" data-i18n="pharmacies"></button>
+      <button class="btn" id="tabRep" data-i18n="reports"></button>
+    </div>
+    <section id="phSec">
+      <div class="card" id="phList"></div>
+      <form id="addPh" class="card grid">
+        <h2 data-i18n="add_pharmacy"></h2>
+        <input name="name" data-i18n-placeholder="ph_name" required>
+        <input name="area" data-i18n-placeholder="ph_area" required>
+        <input name="address" data-i18n-placeholder="ph_address">
+        <input name="phone" data-i18n-placeholder="ph_phone">
+        <h3 data-i18n="pick_title"></h3>
+        <p class="muted" data-i18n="pick_hint"></p>
+        <div id="addMap" class="picker-map"></div>
+        <div class="coords">
+          <input name="lat" type="number" step="any" min="-90" max="90" data-i18n-placeholder="lat" required>
+          <input name="lng" type="number" step="any" min="-180" max="180" data-i18n-placeholder="lng" required>
+          <button type="button" class="btn" id="addLoc" data-i18n="get_loc"></button>
+        </div>
+        <p id="addPickStatus" class="muted"></p>
+        <button class="btn primary" data-i18n="add"></button>
+      </form>
+    </section>
+    <section id="repSec" hidden><div class="card" id="repList"></div></section>
+  </div>
+</main>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/picker.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

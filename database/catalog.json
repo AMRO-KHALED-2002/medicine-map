@@ -1,0 +1,1027 @@
+{
+ "categories": [
+  {
+   "key": "bp",
+   "name_ar": "ضغط الدم",
+   "name_en": "Blood Pressure",
+   "icon": "🩺",
+   "keywords": "ضغط,ارتفاع الضغط,ضغط الدم,hypertension,blood pressure,pressure,bp"
+  },
+  {
+   "key": "diabetes",
+   "name_ar": "السكري والغدد",
+   "name_en": "Diabetes & Hormones",
+   "icon": "🍬",
+   "keywords": "سكر,سكري,السكر,انسولين,diabetes,sugar,insulin,thyroid,غدة,درقيه"
+  },
+  {
+   "key": "heart",
+   "name_ar": "القلب والسيولة",
+   "name_en": "Heart & Blood Thinners",
+   "icon": "❤️",
+   "keywords": "قلب,القلب,جلطه,سيوله,كوليسترول,دهون,heart,cardiac,cholesterol,statin,blood thinner"
+  },
+  {
+   "key": "pain",
+   "name_ar": "المسكنات وخافضات الحرارة",
+   "name_en": "Pain & Fever",
+   "icon": "🤒",
+   "keywords": "الم,مسكن,مسكنات,حراره,سخونه,حمى,صداع,pain,fever,painkiller,headache,analgesic"
+  },
+  {
+   "key": "antibiotics",
+   "name_ar": "المضادات الحيوية",
+   "name_en": "Antibiotics",
+   "icon": "🦠",
+   "keywords": "مضاد حيوي,مضادات حيويه,التهاب,بنسلين,antibiotic,antibiotics,infection,penicillin"
+  },
+  {
+   "key": "skin",
+   "name_ar": "الجلدية والمراهم",
+   "name_en": "Skin & Ointments",
+   "icon": "🧴",
+   "keywords": "جلديه,جلد,مرهم,مراهم,كريم,حكه,جرب,فطريات,حساسيه جلد,skin,dermatology,ointment,cream,scabies,itch,fungal"
+  },
+  {
+   "key": "burns",
+   "name_ar": "الحروق والجروح",
+   "name_en": "Burns & Wounds",
+   "icon": "🔥",
+   "keywords": "حروق,حرق,جروح,جرح,تعقيم,ضمادات,burn,burns,wound,wounds,dressing,antiseptic"
+  },
+  {
+   "key": "respiratory",
+   "name_ar": "الصدر والحساسية",
+   "name_en": "Chest & Allergy",
+   "icon": "🫁",
+   "keywords": "صدر,ربو,كحه,سعال,حساسيه,بخاخ,زكام,asthma,cough,allergy,inhaler,chest,cold,flu"
+  },
+  {
+   "key": "digestive",
+   "name_ar": "الجهاز الهضمي",
+   "name_en": "Digestive",
+   "icon": "🤢",
+   "keywords": "معده,هضم,اسهال,امساك,قيء,جفاف,stomach,digestive,diarrhea,vomiting,constipation,reflux"
+  },
+  {
+   "key": "kids",
+   "name_ar": "الأطفال والفيتامينات",
+   "name_en": "Kids & Vitamins",
+   "icon": "👶",
+   "keywords": "اطفال,طفل,رضع,حليب,فيتامين,فيتامينات,حديد,kids,children,baby,infant,vitamin,vitamins,iron,formula"
+  },
+  {
+   "key": "neuro",
+   "name_ar": "الأعصاب والصرع",
+   "name_en": "Neurology & Epilepsy",
+   "icon": "🧠",
+   "keywords": "اعصاب,صرع,تشنج,صداع نصفي,epilepsy,seizure,nerve,neuro,migraine"
+  }
+ ],
+ "medicines": [
+  {
+   "cat": "bp",
+   "ar": "أملوديبين",
+   "en": "Amlodipine",
+   "aliases": "نورفاسك,norvasc,املور,amlor,املوديبين,amlodipin",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "كونكور (بيسوبرولول)",
+   "en": "Concor (Bisoprolol)",
+   "aliases": "كونكور,concor,concore,كونكر,bisoprolol,بيسوبرولول,بيزوبرولول,bisocor,بيسوكور",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "لوسارتان",
+   "en": "Losartan",
+   "aliases": "كوزار,cozaar,لوزارتان,لوسارتين,losartan potassium",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "فالسارتان",
+   "en": "Valsartan",
+   "aliases": "ديوفان,diovan,فالسارتن",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "أتينولول",
+   "en": "Atenolol",
+   "aliases": "تينورمين,tenormin,اتينولول,atenolol",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "كارفيديلول",
+   "en": "Carvedilol",
+   "aliases": "ديلاترند,dilatrend,كارفيدلول,carvedilol",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "ليسينوبريل",
+   "en": "Lisinopril",
+   "aliases": "زيستريل,zestril,ليزينوبريل,lisinopril",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "راميبريل",
+   "en": "Ramipril",
+   "aliases": "تريتاس,tritace,راميبريل,ramipril",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "فوروسيميد (مدر للبول)",
+   "en": "Furosemide",
+   "aliases": "لازكس,lasix,فيوروسيمايد,مدر للبول,furosemide,frusemide",
+   "scarce": 1,
+   "form": "أقراص / حقن"
+  },
+  {
+   "cat": "bp",
+   "ar": "هيدروكلوروثيازيد",
+   "en": "Hydrochlorothiazide",
+   "aliases": "hctz,hct,هيدروكلوروثيازايد",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "نيفيديبين",
+   "en": "Nifedipine",
+   "aliases": "اداليت,adalat,نيفيدبين,nifedipine",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "bp",
+   "ar": "كابتوبريل",
+   "en": "Captopril",
+   "aliases": "كابوتين,capoten,كابتوبريل,captopril",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "إنسولين",
+   "en": "Insulin",
+   "aliases": "انسولين,insulin,انسولين بشري,human insulin,ابر السكر,insulen,انسولن",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "إنسولين ميكستارد 30/70",
+   "en": "Insulin Mixtard 30/70",
+   "aliases": "ميكستارد,mixtard,ميكستارت,mixtard 30,انسولين خلط,انسولين مخلوط,انسولين عادي ونصف",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "إنسولين لانتوس (جلارجين)",
+   "en": "Insulin Lantus (Glargine)",
+   "aliases": "لانتوس,lantus,جلارجين,glargine,انسولين طويل المفعول,basaglar,toujeo,لانتس",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "إنسولين نوفورابيد (أسبارت)",
+   "en": "Insulin NovoRapid (Aspart)",
+   "aliases": "نوفورابيد,novorapid,novo rapid,aspart,اسبارت,انسولين سريع المفعول,نوفو رابيد",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "إنسولين أكتراپيد / هيوميولين",
+   "en": "Insulin Actrapid / Humulin R",
+   "aliases": "اكتراپيد,اكتراباد,actrapid,هيومولين,humulin,انسولين شفاف,regular insulin,انسولين سريع",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "ميتفورمين",
+   "en": "Metformin",
+   "aliases": "جلوكوفاج,glucophage,ميتفورمين,ميتفورمن,diaformin,ديافورمين,metformin 500,metformin 1000,حبوب السكر",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "جليكلازيد",
+   "en": "Gliclazide",
+   "aliases": "دايامايكرون,diamicron,جليكلازيد,gliclazide,ديامكرون",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "جليميبيريد",
+   "en": "Glimepiride",
+   "aliases": "اماريل,amaryl,جليميبيرايد,glimepiride",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "سيتاغليبتين",
+   "en": "Sitagliptin",
+   "aliases": "جانوفيا,januvia,ستاجليبتين,sitagliptin",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "إمباغليفلوزين",
+   "en": "Empagliflozin",
+   "aliases": "جارديانس,jardiance,empagliflozin,امباجليفلوزين",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "diabetes",
+   "ar": "ليفوثيروكسين (الغدة الدرقية)",
+   "en": "Levothyroxine",
+   "aliases": "يوثيروكس,euthyrox,ايلتروكسين,eltroxin,l thyroxine,ليفوثيروكسين,levothyroxine,الغدة الدرقية,thyroxin",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "أسبرين القلب 75/81",
+   "en": "Aspirin (Cardio 75/81)",
+   "aliases": "اسبرين,aspirin,اسبيرين,cardio aspirin,اسبرين قلب,اسبرين 81,اسبرين 75,asa",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "كلوبيدوجريل",
+   "en": "Clopidogrel",
+   "aliases": "بلافيكس,plavix,كلوبيدوجريل,clopidogrel,كلوبيدوغريل",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "أتورفاستاتين",
+   "en": "Atorvastatin",
+   "aliases": "ليبيتور,lipitor,اتورفاستاتين,atorvastatin,ستاتين,statin,دواء الكوليسترول,اتورفا",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "روزوفاستاتين",
+   "en": "Rosuvastatin",
+   "aliases": "كريستور,crestor,روزوفاستاتين,rosuvastatin,روسوفاستاتين",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "وارفارين",
+   "en": "Warfarin",
+   "aliases": "كومادين,coumadin,وارفارين,warfarin,marevan,ماريفان,مميع الدم",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "ديجوكسين",
+   "en": "Digoxin",
+   "aliases": "لانوكسين,lanoxin,ديجوكسين,digoxin,ديجوكسن",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "أيزوسوربايد مونونيترات",
+   "en": "Isosorbide Mononitrate",
+   "aliases": "ايمدور,imdur,مونوكيت,monoket,ايزوسوربيد,isosorbide",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "سوربيتريت (أيزوسوربايد دينيترات)",
+   "en": "Sorbitrate (Isosorbide Dinitrate)",
+   "aliases": "سوربيتريت,sorbitrate,sorbitrat,isosorbide dinitrate,حبة تحت اللسان,نيتروجليسرين,nitroglycerin,gtn",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "أميودارون",
+   "en": "Amiodarone",
+   "aliases": "كوردارون,cordarone,اميودارون,amiodarone,اميودرون",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "ريفاروكسابان",
+   "en": "Rivaroxaban",
+   "aliases": "زاريلتو,xarelto,ريفاروكسابان,rivaroxaban",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "إينوكسابارين (حقن السيولة)",
+   "en": "Enoxaparin",
+   "aliases": "كلكسان,clexane,لوفينوكس,lovenox,انوكسابارين,enoxaparin,ابر السيولة",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "heart",
+   "ar": "سبيرونولاكتون",
+   "en": "Spironolactone",
+   "aliases": "الداكتون,aldactone,سبيرونولاكتون,spironolactone",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "heart",
+   "ar": "تراي ميتازيدين",
+   "en": "Trimetazidine",
+   "aliases": "فاستاريل,vastarel,تريميتازيدين,trimetazidine",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "pain",
+   "ar": "باراسيتامول (أكامول)",
+   "en": "Paracetamol (Acamol)",
+   "aliases": "اكامول,acamol,اكامول فورت,acamol forte,بانادول,panadol,باراسيتمول,بارسيتامول,adol,ادول,tylenol,تايلينول,اسيتامينوفين,acetaminophen,paracetamol",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "pain",
+   "ar": "إيبوبروفين",
+   "en": "Ibuprofen",
+   "aliases": "بروفين,brufen,ادفيل,advil,نوروفين,nurofen,ايبوبروفن,ibuprofen,ibuprofin",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "pain",
+   "ar": "ديكلوفيناك",
+   "en": "Diclofenac",
+   "aliases": "فولتارين,voltaren,ديكلو,كاتافلام,cataflam,ديكلوفيناك,diclofenac,diclofenak,ابر الم",
+   "scarce": 0,
+   "form": "أقراص / حقن / جل"
+  },
+  {
+   "cat": "pain",
+   "ar": "نابروكسين",
+   "en": "Naproxen",
+   "aliases": "نابروسين,naprosyn,نابروكسين,naproxen,ناكسين",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "pain",
+   "ar": "حمض الميفيناميك",
+   "en": "Mefenamic Acid",
+   "aliases": "بونستان,ponstan,ميفيناميك,mefenamic,بونستن",
+   "scarce": 0,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "pain",
+   "ar": "كيتورولاك",
+   "en": "Ketorolac",
+   "aliases": "توراديول,toradol,كيتورولاك,ketorolac,ابرة مسكن",
+   "scarce": 0,
+   "form": "حقن"
+  },
+  {
+   "cat": "pain",
+   "ar": "بانادول إكسترا",
+   "en": "Panadol Extra (Paracetamol + Caffeine)",
+   "aliases": "بانادول اكسترا,panadol extra,بنادول اكسترا,اكسترا,باراسيتامول مع كافيين",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "بنسلين (فينوكسي ميثيل بنسلين)",
+   "en": "Penicillin V",
+   "aliases": "بنسلين,penicillin,بنيسلين,بنسلين في,penicilin,pen v,phenoxymethylpenicillin,بنسلين عربي,بنسلين انجليزي,بنسلين حبوب",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "بنسلين حقن (بنزاثين بنسلين)",
+   "en": "Benzathine Penicillin Injection",
+   "aliases": "ايكستنسيلين,extencilline,بنزاثين,benzathine,بنسلين حقن,بنسلين طويل المفعول,بيسيلين,bicillin,penicillin injection,penicillin g,ابرة بنسلين",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "أموكسيسيلين",
+   "en": "Amoxicillin",
+   "aliases": "اموكسيل,amoxil,اموكسي,amoxicillin,اموكسيسلين,amoxicilin,اموكسيللين,amoxicillin 500",
+   "scarce": 1,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "أموكسيسيلين شراب للأطفال",
+   "en": "Amoxicillin Syrup (Children)",
+   "aliases": "اموكسيل شراب,amoxil syrup,amoxicillin suspension,اموكسيسيلين معلق,شراب مضاد حيوي اطفال",
+   "scarce": 1,
+   "form": "شراب"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "أوجمنتين (أموكسيسيلين + كلافولانيك)",
+   "en": "Augmentin (Amoxicillin + Clavulanate)",
+   "aliases": "اوجمنتين,augmentin,اوغمنتين,جمنتين,كلافوكس,clavox,amoxiclav,co-amoxiclav,amoxicillin clavulanate,اوجمنتن",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "أزيثروميسين",
+   "en": "Azithromycin",
+   "aliases": "زيثروماكس,zithromax,ازيثرو,azithromycin,ازيثروميسين,azithro,زيثرومكس",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "سيبروفلوكساسين",
+   "en": "Ciprofloxacin",
+   "aliases": "سيبرو,cipro,سيبروفلوكساسين,ciprofloxacin,سيبروفلوكسسين",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "سيفاليكسين",
+   "en": "Cephalexin",
+   "aliases": "كيفلكس,keflex,سيفالكسين,cephalexin,cefalexin",
+   "scarce": 0,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "سيفوروكسيم",
+   "en": "Cefuroxime",
+   "aliases": "زينات,zinnat,سيفوروكسيم,cefuroxime,زيناسيف,zinacef",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "سيفترياكسون",
+   "en": "Ceftriaxone",
+   "aliases": "روسيفين,rocephin,سيفترياكسون,ceftriaxone,سيفترياكزون,ابرة مضاد حيوي",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "ميترونيدازول",
+   "en": "Metronidazole",
+   "aliases": "فلاجيل,flagyl,ميترونيدازول,metronidazole,فلاجايل",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "كلاريثروميسين",
+   "en": "Clarithromycin",
+   "aliases": "كلاسيد,klacid,كلاريثروميسين,clarithromycin,كلاريترومايسين",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "دوكسيسيكلين",
+   "en": "Doxycycline",
+   "aliases": "فيبرامايسين,vibramycin,دوكسيسيكلين,doxycycline,دوكسي",
+   "scarce": 0,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "antibiotics",
+   "ar": "كوتريموكسازول (سيبترين)",
+   "en": "Co-trimoxazole (Septrin)",
+   "aliases": "سيبترين,septrin,باكتريم,bactrim,كوتريموكسازول,cotrimoxazole",
+   "scarce": 0,
+   "form": "أقراص / شراب"
+  },
+  {
+   "cat": "skin",
+   "ar": "بيتاميثازون كريم",
+   "en": "Betamethasone Cream (Betnovate)",
+   "aliases": "بيتنوفيت,betnovate,بيتنوفات,بيتاميثازون,betamethasone,كريم كورتيزون قوي",
+   "scarce": 1,
+   "form": "كريم / مرهم"
+  },
+  {
+   "cat": "skin",
+   "ar": "هيدروكورتيزون كريم",
+   "en": "Hydrocortisone Cream",
+   "aliases": "كورتيزون كريم,hydrocortisone,هيدروكورتيزون,cortisone cream,كريم كورتيزون خفيف",
+   "scarce": 0,
+   "form": "كريم"
+  },
+  {
+   "cat": "skin",
+   "ar": "كلوتريمازول كريم",
+   "en": "Clotrimazole Cream",
+   "aliases": "كانستين,canesten,كلوتريمازول,clotrimazole,كريم فطريات,مرهم فطريات",
+   "scarce": 0,
+   "form": "كريم"
+  },
+  {
+   "cat": "skin",
+   "ar": "حمض الفيوسيديك مرهم",
+   "en": "Fusidic Acid Ointment (Fucidin)",
+   "aliases": "فوسيدين,fucidin,فيوسيديك,fusidic acid,مرهم مضاد حيوي,مرهم التهاب جلد",
+   "scarce": 1,
+   "form": "مرهم"
+  },
+  {
+   "cat": "skin",
+   "ar": "موبيروسين مرهم",
+   "en": "Mupirocin Ointment",
+   "aliases": "بيكتروبان,bactroban,موبيروسين,mupirocin",
+   "scarce": 0,
+   "form": "مرهم"
+  },
+  {
+   "cat": "skin",
+   "ar": "بيرمثرين (كريم الجرب)",
+   "en": "Permethrin Cream (Scabies)",
+   "aliases": "بيرمثرين,permethrin,كريم الجرب,جرب,scabies,الجرب,لايكلير,lyclear,elimite,بيرمترين",
+   "scarce": 1,
+   "form": "كريم"
+  },
+  {
+   "cat": "skin",
+   "ar": "بنزيل بنزوات (لوشن الجرب)",
+   "en": "Benzyl Benzoate Lotion (Scabies)",
+   "aliases": "بنزيل بنزوات,benzyl benzoate,لوشن جرب,لوشن الجرب,scabies lotion,بنزيل",
+   "scarce": 1,
+   "form": "لوشن"
+  },
+  {
+   "cat": "skin",
+   "ar": "إيفرمكتين (أقراص الجرب)",
+   "en": "Ivermectin",
+   "aliases": "ايفرمكتين,ivermectin,سكابو,scabo,ستروميكتول,stromectol,حبوب الجرب,ايفرمكتن",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "skin",
+   "ar": "أكسيد الزنك مرهم",
+   "en": "Zinc Oxide Ointment",
+   "aliases": "زنك مرهم,zinc oxide,اكسيد الزنك,مرهم الزنك,مرهم حفاض,مرهم التهاب الحفاض",
+   "scarce": 0,
+   "form": "مرهم"
+  },
+  {
+   "cat": "skin",
+   "ar": "كالامين لوشن",
+   "en": "Calamine Lotion",
+   "aliases": "كالامين,calamine,لوشن حكة,لوشن الحكة,calamin",
+   "scarce": 0,
+   "form": "لوشن"
+  },
+  {
+   "cat": "skin",
+   "ar": "كيتوكونازول",
+   "en": "Ketoconazole (Cream / Shampoo)",
+   "aliases": "نيزورال,nizoral,كيتوكونازول,ketoconazole,شامبو فطريات,كيتوكونازل",
+   "scarce": 0,
+   "form": "كريم / شامبو"
+  },
+  {
+   "cat": "skin",
+   "ar": "تيربينافين",
+   "en": "Terbinafine",
+   "aliases": "لاميسيل,lamisil,تيربينافين,terbinafine",
+   "scarce": 0,
+   "form": "كريم / أقراص"
+  },
+  {
+   "cat": "skin",
+   "ar": "أسيكلوفير",
+   "en": "Acyclovir",
+   "aliases": "زوفيراكس,zovirax,اسيكلوفير,acyclovir,aciclovir,هربس,herpes",
+   "scarce": 0,
+   "form": "كريم / أقراص"
+  },
+  {
+   "cat": "skin",
+   "ar": "فازلين",
+   "en": "Vaseline (Petroleum Jelly)",
+   "aliases": "فازلين,vaseline,فازلين طبي,petroleum jelly,مرطب,vasalin",
+   "scarce": 0,
+   "form": "مرهم"
+  },
+  {
+   "cat": "burns",
+   "ar": "سلفاديازين الفضة (كريم الحروق)",
+   "en": "Silver Sulfadiazine (Flamazine)",
+   "aliases": "فلامازين,flamazine,سلفاديازين الفضه,silver sulfadiazine,silvadene,سيلفادين,كريم حروق,مرهم حروق,burn cream,فلاميزين",
+   "scarce": 1,
+   "form": "كريم"
+  },
+  {
+   "cat": "burns",
+   "ar": "ميبو مرهم الحروق",
+   "en": "Mebo Burn Ointment",
+   "aliases": "ميبو,mebo,مرهم ميبو,مرهم حروق عشبي,ميبو حروق",
+   "scarce": 1,
+   "form": "مرهم"
+  },
+  {
+   "cat": "burns",
+   "ar": "شاش الحروق (جيلونت)",
+   "en": "Paraffin Gauze (Jelonet)",
+   "aliases": "جيلونت,jelonet,شاش حروق,شاش براف,paraffin gauze,tulle gras,شاش دهني,جلونت",
+   "scarce": 1,
+   "form": "ضماد"
+  },
+  {
+   "cat": "burns",
+   "ar": "بيتادين",
+   "en": "Povidone Iodine (Betadine)",
+   "aliases": "بيتادين,betadine,بوفيدون,povidone,povidone iodine,محلول معقم,مطهر,betadin",
+   "scarce": 1,
+   "form": "محلول"
+  },
+  {
+   "cat": "burns",
+   "ar": "كلورهيكسيدين / سافلون",
+   "en": "Chlorhexidine (Savlon)",
+   "aliases": "سافلون,savlon,كلورهيكسيدين,chlorhexidine,هيبيسكراب,hibiscrub,مطهر جروح",
+   "scarce": 0,
+   "form": "محلول"
+  },
+  {
+   "cat": "burns",
+   "ar": "محلول ملحي (نورمال سالاين)",
+   "en": "Normal Saline",
+   "aliases": "نورمال سالاين,normal saline,سالين,saline,محلول ملحي,مغذي,محلول وريدي,نورمال سلاين,nacl",
+   "scarce": 1,
+   "form": "محلول"
+  },
+  {
+   "cat": "burns",
+   "ar": "شاش معقم وضمادات",
+   "en": "Sterile Gauze & Bandages",
+   "aliases": "شاش,gauze,ضمادات,bandage,رباط,شاش معقم,لاصق جروح,dressing",
+   "scarce": 1,
+   "form": "مستلزمات"
+  },
+  {
+   "cat": "burns",
+   "ar": "مطعوم التيتانوس",
+   "en": "Tetanus Toxoid Vaccine",
+   "aliases": "تيتانوس,tetanus,tt,مطعوم تيتانوس,ابرة تيتانوس,مصل الكزاز,كزاز",
+   "scarce": 1,
+   "form": "حقن"
+  },
+  {
+   "cat": "burns",
+   "ar": "بيبانثين كريم",
+   "en": "Bepanthen Cream (Dexpanthenol)",
+   "aliases": "بيبانثين,bepanthen,بانثينول,dexpanthenol,panthenol,بيبانتين",
+   "scarce": 0,
+   "form": "كريم"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "سالبيوتامول (بخاخ الربو)",
+   "en": "Salbutamol (Ventolin Inhaler)",
+   "aliases": "فنتولين,ventolin,سالبيوتامول,salbutamol,بخاخ الربو,بخاخ ربو,بخاخ,inhaler,albuterol,فينتولين",
+   "scarce": 1,
+   "form": "بخاخ"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "بيوديزونيد",
+   "en": "Budesonide (Pulmicort)",
+   "aliases": "بلمكورت,pulmicort,بيوديزونيد,budesonide,بخاخ كورتيزون",
+   "scarce": 1,
+   "form": "بخاخ / نيبولايزر"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "سالميتيرول + فلوتيكازون",
+   "en": "Seretide (Salmeterol + Fluticasone)",
+   "aliases": "سيريتايد,seretide,سيريتيد,advair,فلوتيكازون,fluticasone,سالميتيرول",
+   "scarce": 1,
+   "form": "بخاخ"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "لوراتادين",
+   "en": "Loratadine",
+   "aliases": "كلاريتين,claritin,لوراتادين,loratadine,لوراتدين,مضاد حساسية",
+   "scarce": 0,
+   "form": "أقراص / شراب"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "سيتريزين",
+   "en": "Cetirizine",
+   "aliases": "زيرتك,zyrtec,سيتريزين,cetirizine,سيتيريزين",
+   "scarce": 0,
+   "form": "أقراص / شراب"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "سيبروهبتادين",
+   "en": "Cyproheptadine",
+   "aliases": "بيرياكتين,periactin,سيبروهبتادين,cyproheptadine,مفتح شهية",
+   "scarce": 0,
+   "form": "أقراص / شراب"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "مونتيلوكاست",
+   "en": "Montelukast",
+   "aliases": "سينجولير,singulair,مونتيلوكاست,montelukast,مونتلوكاست",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "أمبروكسول (شراب كحة)",
+   "en": "Ambroxol Syrup",
+   "aliases": "موكوسولفان,mucosolvan,امبروكسول,ambroxol,شراب كحة,شراب سعال,امبروكسل",
+   "scarce": 0,
+   "form": "شراب"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "بروموهكسين",
+   "en": "Bromhexine",
+   "aliases": "بيسولفون,bisolvon,بروموهكسين,bromhexine",
+   "scarce": 0,
+   "form": "شراب"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "شراب كحة جافة (ديكستروميثورفان)",
+   "en": "Dextromethorphan Cough Syrup",
+   "aliases": "بنيلين,benylin,ديكستروميثورفان,dextromethorphan,كحه جافه,شراب كحه جافه",
+   "scarce": 0,
+   "form": "شراب"
+  },
+  {
+   "cat": "respiratory",
+   "ar": "بريدنيزولون",
+   "en": "Prednisolone",
+   "aliases": "دلتاكورتريل,deltacortril,بريدنيزولون,prednisolone,بردنيزولون,كورتيزون حبوب,prednisone",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "digestive",
+   "ar": "أوميبرازول",
+   "en": "Omeprazole",
+   "aliases": "لوسيك,losec,اوميز,omez,اوميبرازول,omeprazole,اوميبرازل,حموضه",
+   "scarce": 0,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "digestive",
+   "ar": "إيزوميبرازول",
+   "en": "Esomeprazole",
+   "aliases": "نيكسيوم,nexium,ايزوميبرازول,esomeprazole,اسوميبرازول",
+   "scarce": 0,
+   "form": "أقراص"
+  },
+  {
+   "cat": "digestive",
+   "ar": "دومبيريدون",
+   "en": "Domperidone",
+   "aliases": "موتيليوم,motilium,دومبيريدون,domperidone,دومبريدون",
+   "scarce": 0,
+   "form": "أقراص / شراب"
+  },
+  {
+   "cat": "digestive",
+   "ar": "ميتوكلوبراميد",
+   "en": "Metoclopramide",
+   "aliases": "بريمبيران,primperan,ميتوكلوبراميد,metoclopramide,ابرة قيء",
+   "scarce": 0,
+   "form": "أقراص / حقن"
+  },
+  {
+   "cat": "digestive",
+   "ar": "أملاح معالجة الجفاف",
+   "en": "Oral Rehydration Salts (ORS)",
+   "aliases": "اورس,ors,املاح الجفاف,املاح الارواء,اورالايت,oralite,املاح معالجه الجفاف,rehydration,اورال",
+   "scarce": 1,
+   "form": "مسحوق"
+  },
+  {
+   "cat": "digestive",
+   "ar": "لوبيراميد",
+   "en": "Loperamide",
+   "aliases": "ايموديوم,imodium,لوبيراميد,loperamide,لوبراميد,وقف الاسهال",
+   "scarce": 0,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "digestive",
+   "ar": "هيوسين بوتيل بروميد",
+   "en": "Hyoscine Butylbromide",
+   "aliases": "بوسكوبان,buscopan,هيوسين,hyoscine,مغص,مضاد تقلصات",
+   "scarce": 0,
+   "form": "أقراص / حقن"
+  },
+  {
+   "cat": "digestive",
+   "ar": "لاكتولوز",
+   "en": "Lactulose",
+   "aliases": "دوفالاك,duphalac,لاكتولوز,lactulose,ملين,امساك",
+   "scarce": 0,
+   "form": "شراب"
+  },
+  {
+   "cat": "digestive",
+   "ar": "مالوكس / جافيسكون",
+   "en": "Antacid (Maalox / Gaviscon)",
+   "aliases": "مالوكس,maalox,جافيسكون,gaviscon,antacid,مضاد حموضه,حرقه معده",
+   "scarce": 0,
+   "form": "شراب / أقراص"
+  },
+  {
+   "cat": "digestive",
+   "ar": "زنك (للإسهال عند الأطفال)",
+   "en": "Zinc Sulfate",
+   "aliases": "زنك,zinc,زنك شراب,zinc syrup,كبريتات الزنك,زنك اطفال",
+   "scarce": 1,
+   "form": "شراب / أقراص"
+  },
+  {
+   "cat": "kids",
+   "ar": "باراسيتامول شراب للأطفال",
+   "en": "Paracetamol Syrup (Children)",
+   "aliases": "اكامول شراب,acamol syrup,بانادول اطفال,panadol children,باراسيتامول قطرة,paracetamol drops,شراب خافض حرارة,خافض حرارة اطفال,اكامول اطفال,باراسيتامول اطفال",
+   "scarce": 1,
+   "form": "شراب / قطرة"
+  },
+  {
+   "cat": "kids",
+   "ar": "إيبوبروفين شراب للأطفال",
+   "en": "Ibuprofen Syrup (Children)",
+   "aliases": "بروفين شراب,brufen syrup,نوروفين اطفال,nurofen children,ibuprofen suspension,بروفين اطفال",
+   "scarce": 1,
+   "form": "شراب"
+  },
+  {
+   "cat": "kids",
+   "ar": "حليب الأطفال الصناعي",
+   "en": "Infant Formula",
+   "aliases": "حليب اطفال,حليب رضع,infant formula,baby milk,nan,نان,ابتاميل,aptamil,sma,حليب صناعي,بيبيلاك",
+   "scarce": 1,
+   "form": "حليب"
+  },
+  {
+   "cat": "kids",
+   "ar": "فيتامين د",
+   "en": "Vitamin D",
+   "aliases": "فيتامين دي,vitamin d,vit d,d3,فيجانتول,vigantol,ديفارول,devarol,فيتامين د3,قطرة فيتامين د",
+   "scarce": 0,
+   "form": "قطرة / أقراص"
+  },
+  {
+   "cat": "kids",
+   "ar": "حديد",
+   "en": "Iron (Ferrous Sulfate)",
+   "aliases": "حديد,iron,ferrous,ferrous sulfate,فيرو,ferro,شراب حديد,فيروس,فقر الدم,anemia",
+   "scarce": 1,
+   "form": "شراب / أقراص"
+  },
+  {
+   "cat": "kids",
+   "ar": "حمض الفوليك",
+   "en": "Folic Acid",
+   "aliases": "فوليك,folic,folic acid,حمض الفوليك,فولات,حمل,folate",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "kids",
+   "ar": "فيتامين سي",
+   "en": "Vitamin C",
+   "aliases": "فيتامين سي,vitamin c,vit c,سي,redoxon,ريدوكسون,اسكوربيك,ascorbic",
+   "scarce": 0,
+   "form": "أقراص فوارة"
+  },
+  {
+   "cat": "kids",
+   "ar": "فيتامينات متعددة للأطفال (قطرة)",
+   "en": "Multivitamin Drops (Children)",
+   "aliases": "ابيديك,abidec,فيتامينات اطفال,multivitamin,قطرة فيتامين,بيدياكيد,سيتافيت",
+   "scarce": 0,
+   "form": "قطرة"
+  },
+  {
+   "cat": "kids",
+   "ar": "زنك شراب",
+   "en": "Zinc Syrup",
+   "aliases": "زنك شراب اطفال,zinc syrup kids,زنك فيتامين",
+   "scarce": 0,
+   "form": "شراب"
+  },
+  {
+   "cat": "neuro",
+   "ar": "كاربامازبين",
+   "en": "Carbamazepine",
+   "aliases": "تيجريتول,tegretol,كاربامازبين,carbamazepine,كاربمازبين,صرع",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "neuro",
+   "ar": "فالبروات الصوديوم",
+   "en": "Sodium Valproate",
+   "aliases": "ديباكين,depakine,فالبروات,valproate,valproic acid,فالبرويك,ديباكن",
+   "scarce": 1,
+   "form": "أقراص / شراب"
+  },
+  {
+   "cat": "neuro",
+   "ar": "فينيتوين",
+   "en": "Phenytoin",
+   "aliases": "ابانوتين,epanutin,فينيتوين,phenytoin,dilantin,دايلانتين",
+   "scarce": 1,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "neuro",
+   "ar": "ليفيتيراسيتام",
+   "en": "Levetiracetam",
+   "aliases": "كيبرا,keppra,ليفيتيراسيتام,levetiracetam,ليفيتراسيتام",
+   "scarce": 1,
+   "form": "أقراص"
+  },
+  {
+   "cat": "neuro",
+   "ar": "جابابنتين",
+   "en": "Gabapentin",
+   "aliases": "نيورونتين,neurontin,جابابنتين,gabapentin,غابابنتين",
+   "scarce": 0,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "neuro",
+   "ar": "بريجابالين",
+   "en": "Pregabalin",
+   "aliases": "ليريكا,lyrica,بريجابالين,pregabalin,بريغابالين",
+   "scarce": 0,
+   "form": "كبسولات"
+  },
+  {
+   "cat": "neuro",
+   "ar": "نيوروبيون (ب المركب)",
+   "en": "Neurobion (Vitamin B Complex)",
+   "aliases": "نيوروبيون,neurobion,فيتامين ب,vitamin b complex,b12,ب12,فيتامين ب12,vitamin b12,نيوروبايون",
+   "scarce": 0,
+   "form": "أقراص / حقن"
+  },
+  {
+   "cat": "neuro",
+   "ar": "سوماتريبتان (صداع نصفي)",
+   "en": "Sumatriptan",
+   "aliases": "ايميجران,imigran,سوماتريبتان,sumatriptan,صداع نصفي,شقيقه,migraine",
+   "scarce": 0,
+   "form": "أقراص"
+  }
+ ]
+}

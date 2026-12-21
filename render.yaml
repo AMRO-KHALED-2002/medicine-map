@@ -1,0 +1,18 @@
+# ملف إعداد النشر على Render.com (Blueprint). انظر docs/DEPLOY.md
+services:
+  - type: web
+    name: medicine-map
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/categories
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@example.com
+      - key: ADMIN_PASSWORD
+        sync: false   # اكتب كلمة مرور قوية في لوحة Render
